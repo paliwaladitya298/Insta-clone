@@ -1,0 +1,497 @@
+:root {
+  --bg: #ffffff;
+  --text: #111;
+  --muted: #777;
+  --line: #eaeaea;
+  --soft: #f5f5f5;
+  --soft2: #f2f2f2;
+  --accent1: #ff2a68;
+  --accent2: #ff8a00;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: #fff;
+  color: var(--text);
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+}
+
+a { color: inherit; text-decoration: none; }
+
+.igViewport {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: #fff;
+}
+
+.igApp {
+  width: 100%;
+  max-width: 420px;
+  min-height: 100vh;
+  background: #fff;
+  border-left: 1px solid var(--line);
+  border-right: 1px solid var(--line);
+  display: flex;
+  flex-direction: column;
+}
+
+.igTopBar {
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 14px;
+  border-bottom: 1px solid var(--line);
+}
+
+.igLogo {
+  font-size: 28px;
+  font-weight: 800;
+  background: linear-gradient(90deg, var(--accent1), var(--accent2));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  letter-spacing: -0.5px;
+}
+
+.igIconBtn {
+  border: none;
+  background: transparent;
+  padding: 6px;
+  border-radius: 10px;
+}
+
+.igContent {
+  flex: 1;
+  padding-bottom: 72px;
+}
+
+.igBottomNav {
+  position: sticky;
+  bottom: 0;
+  background: #fff;
+  border-top: 1px solid var(--line);
+}
+
+.igBottomNavInner {
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  max-width: 420px;
+  margin: 0 auto;
+}
+
+.igTab {
+  width: 64px;
+  height: 64px;
+  display: grid;
+  place-items: center;
+}
+
+.igTabActive svg {
+  color: #111 !important;
+}
+
+.igPlusWrap {
+  width: 40px;
+  height: 40px;
+  border: 2px solid #111;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+}
+
+.igPage {
+  padding: 12px 14px;
+}
+
+.igMuted { color: var(--muted); }
+.igSmall { font-size: 12px; }
+
+.igEmpty {
+  padding: 46px 18px;
+  text-align: center;
+  color: var(--muted);
+}
+
+.igEmptyIcon {
+  font-size: 44px;
+  margin-bottom: 10px;
+  color: #bbb;
+}
+
+.igTitleBar {
+  height: 52px;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+  border-bottom: 1px solid var(--line);
+  margin: -12px -14px 12px;
+}
+
+.igAuthWrap {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: #fff;
+}
+
+.igAuthCard {
+  width: 100%;
+  max-width: 520px;
+  text-align: center;
+}
+
+.igAuthTitle {
+  font-size: 56px;
+  font-weight: 800;
+  margin: 0;
+  background: linear-gradient(90deg, var(--accent1), var(--accent2));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.igAuthSubtitle {
+  margin: 6px 0 26px;
+  color: var(--muted);
+  font-size: 18px;
+}
+
+.igField {
+  width: 100%;
+  background: var(--soft);
+  border: 1px solid var(--soft);
+  border-radius: 12px;
+  padding: 16px 18px;
+  font-size: 16px;
+  outline: none;
+}
+
+.igFieldRow {
+  position: relative;
+  margin-bottom: 14px;
+}
+
+.igFieldIcon {
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  background: transparent;
+}
+
+.igLink {
+  color: var(--accent1);
+  font-weight: 600;
+}
+
+.igForgot {
+  text-align: right;
+  margin: 6px 0 18px;
+}
+
+.igBtn {
+  width: 100%;
+  border: none;
+  border-radius: 14px;
+  padding: 14px 16px;
+  font-weight: 700;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.igBtnGrad {
+  color: #fff;
+  background: linear-gradient(90deg, var(--accent1), var(--accent2));
+  box-shadow: 0 10px 22px rgba(255, 42, 104, 0.25);
+}
+
+.igBtnSoft {
+  background: var(--soft2);
+  color: #111;
+}
+
+.igOr {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 22px 0;
+  color: var(--muted);
+}
+
+.igOr::before,
+.igOr::after {
+  content: "";
+  height: 1px;
+  background: var(--line);
+  flex: 1;
+}
+
+.igError {
+  color: var(--accent1);
+  margin: 10px 0;
+}
+
+.igSearchBar {
+  padding: 6px 0 12px;
+}
+
+.igInput {
+  width: 100%;
+  background: var(--soft);
+  border: 1px solid var(--soft);
+  border-radius: 14px;
+  padding: 14px 16px;
+  font-size: 16px;
+  outline: none;
+}
+
+.igGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2px;
+}
+
+.igGridTight {
+  gap: 1px;
+}
+
+.igGridItem {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  background: #ddd;
+}
+
+.igGridItem img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.igGridItemSquare {
+  aspect-ratio: 1 / 1;
+}
+
+.igList {
+  display: grid;
+  gap: 0;
+}
+
+.igActivityRow {
+  display: grid;
+  grid-template-columns: 44px 1fr 64px;
+  gap: 12px;
+  align-items: center;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.igActivityText {
+  display: grid;
+  gap: 2px;
+}
+
+.igAvatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #ddd, #f3f3f3);
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+}
+
+.igThumb {
+  width: 56px;
+  height: 56px;
+  border-radius: 10px;
+  object-fit: cover;
+  border: 1px solid var(--line);
+}
+
+.igFollowPill {
+  justify-self: end;
+  padding: 10px 16px;
+  border-radius: 14px;
+  color: #fff;
+  background: linear-gradient(90deg, var(--accent1), var(--accent2));
+  font-weight: 700;
+  text-align: center;
+}
+
+.igProfileTop {
+  padding: 8px 0 8px;
+}
+
+.igProfileNameRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 14px;
+}
+
+.igProfileHandle {
+  font-weight: 700;
+  font-size: 18px;
+}
+
+.igProfileHeader {
+  display: grid;
+  grid-template-columns: 92px 1fr;
+  gap: 10px;
+  align-items: center;
+  padding: 14px;
+}
+
+.igProfileAvatar {
+  width: 84px;
+  height: 84px;
+  border-radius: 999px;
+  background: #fff;
+  border: 3px solid #ff2a68;
+  outline: 3px solid #ffcc00;
+  outline-offset: -6px;
+  display: grid;
+  place-items: center;
+  font-weight: 800;
+}
+
+.igCounts {
+  display: flex;
+  justify-content: space-around;
+  gap: 8px;
+}
+
+.igCountNum { font-weight: 800; text-align: center; }
+.igCountLbl { color: var(--muted); font-size: 13px; text-align: center; }
+
+.igProfileDisplay {
+  padding: 0 14px;
+  font-weight: 600;
+}
+
+.igProfileButtons {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  padding: 12px 14px;
+}
+
+.igProfileTabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.igProfileTab {
+  height: 44px;
+  display: grid;
+  place-items: center;
+  color: var(--muted);
+}
+
+.igProfileTabActive {
+  color: #111;
+  border-bottom: 2px solid #111;
+}
+
+.igNewPostHeader {
+  height: 56px;
+  display: grid;
+  grid-template-columns: 56px 1fr 72px;
+  align-items: center;
+  padding: 0 8px;
+  border-bottom: 1px solid var(--line);
+}
+
+.igHeaderTitle {
+  text-align: center;
+  font-weight: 700;
+}
+
+.igHeaderRight {
+  text-align: right;
+  color: var(--accent1);
+  font-weight: 700;
+  background: transparent;
+  border: none;
+}
+
+.igForm {
+  padding: 10px 14px;
+}
+
+.igLabel {
+  font-weight: 600;
+  margin: 14px 0 8px;
+}
+
+.igTextarea {
+  width: 100%;
+  min-height: 56px;
+  resize: none;
+  background: var(--soft);
+  border: 1px solid var(--soft);
+  border-radius: 14px;
+  padding: 14px 16px;
+  font-size: 16px;
+  outline: none;
+}
+
+.igPost {
+  border-bottom: 1px solid var(--line);
+  padding: 0 0 12px;
+}
+
+.igPostHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 14px;
+}
+
+.igPostUser {
+  font-weight: 700;
+}
+
+.igPostImg {
+  width: 100%;
+  display: block;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  background: #ddd;
+}
+
+.igPostActions {
+  display: flex;
+  gap: 14px;
+  padding: 10px 14px 0;
+}
+
+.igPostMeta {
+  padding: 6px 14px 0;
+}
+
+.igPostCaption {
+  padding: 6px 14px 0;
+}
+
+.igInlineBtn {
+  border: none;
+  background: transparent;
+  padding: 0;
+}
